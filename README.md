@@ -1,12 +1,12 @@
 <h1 align="center">Hi 👋, I'm Arun Kumar A S</h1>
-<h3 align="center">A passionate Quality Analyst from India</h3>
+<h3 align="center">A passionate Quality Assurance Engineer from India</h3>
 <img align="right" alt="Coding" width="400" src="https://media.tenor.com/IieZUsqoYCwAAAAM/developer.gif">
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=arunkumaras1998&label=Profile%20views&color=0e75b6&style=flat" alt="arunkumaras1998" /> </p>
 
-- 🔭 I’m currently working on **Quality Analyst Engineer**
+- 🔭 I’m currently working on **Quality Assurance Engineer**
 
-- 🌱 I’m currently learning **Playwright TypeScript Web Automation**
+- 🌱 I’m currently learning **Agentic AI with Python**
 
 - 👨‍💻 All of my projects are available at [GitHub](https://github.com/arunkumaras1998)
 
